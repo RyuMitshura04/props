@@ -1,0 +1,8 @@
+Fetching: The file will extracting the historical Data from the Binance Data vision
+using a CSV file to the data downloaded is comprimised of BTC/USDT from January 1, 2025 to  December 30, 2025
+with a trading time of 1 minute 
+
+Sorting: From the extracted data from binance it will be sorted into
+OHLCV(Open, High, Low, Close, Volume) into a from of graph in order to
+simplify the file extracted
+
